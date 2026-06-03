@@ -1,0 +1,24 @@
+{
+  "extends": "python-dev",
+  "meta": {
+    "name": "uv",
+    "description": "uv Python package manager — PyPI access and virtualenv/tool management"
+  },
+  "filesystem": {
+    "allow": [
+      "$HOME/.cache/uv",
+      "$XDG_DATA_HOME/uv",
+      { "path": "$HOME/Library/Caches/uv", "when": "macos" },
+      { "path": "$HOME/Library/Application Support/uv", "when": "macos" }
+    ],
+    "read": [
+      "$HOME/.config/uv"
+    ]
+  },
+  "network": {
+    "allow_domain": [
+      "pypi.org",
+      "files.pythonhosted.org"
+    ]
+  }
+}

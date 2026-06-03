@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "name": "brewview",
+    "version": "1.0.0",
+    "description": "Minimal sandbox for serving and testing the brew.yoda.cc static web app. Grants read/write to the project workdir, allows listening on common dev-server ports, and restricts outbound network to exactly the two APIs brewview uses: formulae.brew.sh and api.github.com."
+  },
+  "workdir": {
+    "access": "readwrite"
+  },
+  "groups": {
+    "include": [
+      "system_read_macos",
+      "system_write_macos",
+      "node_runtime",
+      "user_caches_macos"
+    ]
+  },
+  "network": {
+    "allow_domain": [
+      "formulae.brew.sh",
+      "api.github.com"
+    ],
+    "listen_port": [3000, 3001, 8000, 8080]
+  }
+}

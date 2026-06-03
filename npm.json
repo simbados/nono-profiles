@@ -1,0 +1,35 @@
+{
+  "extends": "node-dev",
+  "meta": {
+    "name": "npm",
+    "description": "Node.js npm tooling profile"
+  },
+  "commands": {
+    "allow": ["npm", "node"]
+  },
+  "filesystem": {
+    "read_file": [
+      "$HOME/.npmrc"
+    ],
+    "bypass_protection": [
+      "$HOME/.npmrc"
+    ],
+    "allow": [
+      "$HOME/.npm",
+      "$WORKDIR",
+      "$XDG_DATA_HOME/fnm/node-versions"
+    ],
+    "read": [
+      "$XDG_STATE_HOME/fnm_multishells",
+      "$XDG_DATA_HOME/fnm"
+    ]
+  },
+  "network": {
+    "allow_domain": [
+      "registry.npmjs.org",
+      "api.github.com",
+      "github.com",
+      "raw.githubusercontent.com"
+    ]
+  }
+}
