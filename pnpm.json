@@ -1,0 +1,22 @@
+{
+  "extends": "npm",
+  "meta": {
+    "name": "pnpm",
+    "description": "Node.js pnpm tooling profile"
+  },
+  "commands": {
+    "allow": ["pnpm"]
+  },
+  "filesystem": {
+    "allow": [
+      { "path": "$HOME/Library/Preferences/pnpm", "when": "macos" },
+      { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" },
+      "$HOME/Library/pnpm",
+      "$HOME/Library/Caches/pnpm"
+    ],
+    "bypass_protection": [
+      { "path": "$HOME/Library/Preferences/pnpm", "when": "macos" },
+      { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" }
+    ]
+  }
+}
