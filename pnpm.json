@@ -12,11 +12,14 @@
       { "path": "$HOME/Library/Preferences/pnpm", "when": "macos" },
       { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" },
       "$HOME/Library/pnpm",
-      "$HOME/Library/Caches/pnpm"
+      "$HOME/Library/Caches/pnpm",
+      "$XDG_STATE_HOME/pnpm"
     ],
     "bypass_protection": [
       { "path": "$HOME/Library/Preferences/pnpm", "when": "macos" },
-      { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" }
+      { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" },
+      "$HOME/Library/pnpm",
+      "$HOME/Library/Caches/pnpm"
     ]
   }
 }
