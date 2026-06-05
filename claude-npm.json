@@ -1,0 +1,26 @@
+{
+  "extends": "claude-code",
+  "meta": {
+    "name": "claude-npm",
+    "description": "Claude Code with npm/fnm support for Node.js development"
+  },
+  "commands": {
+    "allow": ["npm", "node"]
+  },
+  "filesystem": {
+    "allow": [
+      "$HOME/.npm",
+      "$XDG_DATA_HOME/fnm/node-versions"
+    ],
+    "read": [
+      "$XDG_STATE_HOME/fnm_multishells",
+      "$XDG_DATA_HOME/fnm"
+    ],
+    "read_file": [
+      "$HOME/.npmrc"
+    ],
+    "bypass_protection": [
+      "$HOME/.npmrc"
+    ]
+  }
+}
