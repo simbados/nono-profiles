@@ -20,6 +20,9 @@
       { "path": "$XDG_CONFIG_HOME/pnpm", "when": "linux" },
       "$HOME/Library/pnpm",
       "$HOME/Library/Caches/pnpm"
+    ],
+    "read": [
+      "$HOME/projects/config/pnpm"
     ]
   }
 }

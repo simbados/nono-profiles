@@ -12,7 +12,8 @@
       { "path": "$HOME/Library/Application Support/uv", "when": "macos" }
     ],
     "read": [
-      "$HOME/.config/uv"
+      "$HOME/.config/uv",
+      "$HOME/projects/config/uv"
     ]
   },
   "network": {

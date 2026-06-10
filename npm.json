@@ -21,7 +21,8 @@
     ],
     "read": [
       "$XDG_STATE_HOME/fnm_multishells",
-      "$XDG_DATA_HOME/fnm"
+      "$XDG_DATA_HOME/fnm",
+      "$HOME/projects/config/npm"
     ]
   },
   "network": {
