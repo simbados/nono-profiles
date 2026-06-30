@@ -1,0 +1,16 @@
+{
+  "extends": ["npm", "pnpm"],
+  "meta": {
+    "name": "node-shell",
+    "description": "Interactive fish subshell for Node.js development. Extends npm and pnpm (registry access, .npmrc, fnm, pnpm store, workdir) and additionally grants read+write to the fish history and cache directories."
+  },
+  "workdir": {
+    "access": "readwrite"
+  },
+  "filesystem": {
+    "allow": [
+      "$XDG_DATA_HOME/fish",
+      "$XDG_CACHE_HOME/fish"
+    ]
+  }
+}
